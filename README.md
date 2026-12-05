@@ -2,7 +2,7 @@
 
 `omarchy-ssh-askpass` is a small Qt Quick prompt for SSH key passphrases. OpenSSH can invoke it through `SSH_ASKPASS`; it writes the accepted passphrase to standard output for its caller, clears its mutable buffers, and exits nonzero when the prompt is dismissed.
 
-The prompt follows Omarchy's current theme and language. This app does not start an agent or add keys by itself.
+The prompt follows Omarchy's current theme and language. The package also installs `omarchy-ssh-agent.service`, a per-user OpenSSH agent that listens on `$XDG_RUNTIME_DIR/omarchy/ssh-agent`. Omarchy configures `SSH_AUTH_SOCK` for applications and enables the service from its SSH-agent setup command. The service uses the user's runtime directory and does not run as root.
 
 Build it from the monorepo root:
 

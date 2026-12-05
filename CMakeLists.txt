@@ -30,3 +30,5 @@ target_compile_options(omarchy-ssh-askpass PRIVATE -Wall -Wextra -Wpedantic -Wer
 include(GNUInstallDirs)
 install(TARGETS omarchy-ssh-askpass RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES LICENSE DESTINATION ${CMAKE_INSTALL_DATADIR}/licenses/omarchy-ssh-askpass)
+install(FILES share/systemd/user/omarchy-ssh-agent.service
+  DESTINATION ${CMAKE_INSTALL_LIBDIR}/systemd/user)
