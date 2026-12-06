@@ -30,6 +30,7 @@ int main(int argc, char* argv[]) {
   Translator translator;
   app.installTranslator(&translator);
   Theme theme;
+  theme.followSystemFont();
 
   QQmlApplicationEngine engine;
   QObject::connect(&translator, &Translator::changed, &engine,

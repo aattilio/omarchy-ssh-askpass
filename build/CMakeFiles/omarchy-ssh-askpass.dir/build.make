@@ -148,6 +148,7 @@ omarchy-ssh-askpass: /usr/lib/libQt6Qml.so.6.12.1
 omarchy-ssh-askpass: /usr/lib/libQt6Network.so.6.12.1
 omarchy-ssh-askpass: /usr/lib/libQt6Core.so.6.12.1
 omarchy-ssh-askpass: /usr/lib/libsodium.so
+omarchy-ssh-askpass: /usr/lib/libfontconfig.so
 omarchy-ssh-askpass: CMakeFiles/omarchy-ssh-askpass.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/kairosci/prwork/sync/omarchy-ssh-askpass/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable omarchy-ssh-askpass"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/omarchy-ssh-askpass.dir/link.txt --verbose=$(VERBOSE)

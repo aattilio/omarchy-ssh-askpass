@@ -1,10 +1,10 @@
-Start testing: Dec 06 17:25 CET
+Start testing: Dec 06 17:41 CET
 ----------------------------------------------------------
 1/1 Testing: ssh_askpass_tests
 1/1 Test: ssh_askpass_tests
 Command: "/home/kairosci/prwork/sync/omarchy-ssh-askpass/build/ssh_askpass_tests"
 Directory: /home/kairosci/prwork/sync/omarchy-ssh-askpass/build
-"ssh_askpass_tests" start time: Dec 06 17:25 CET
+"ssh_askpass_tests" start time: Dec 06 17:41 CET
 Output:
 ----------------------------------------------------------
 ********* Start testing of SshAskpassTests *********
@@ -14,19 +14,20 @@ PASS   : SshAskpassTests::controllerPrompt()
 PASS   : SshAskpassTests::controllerAcceptWritesPassphrase()
 PASS   : SshAskpassTests::controllerCancel()
 PASS   : SshAskpassTests::themeReadsColorsToml()
+PASS   : SshAskpassTests::themeTextScaleFollowsShellToml()
 PASS   : SshAskpassTests::translatorStatics()
 PASS   : SshAskpassTests::translatorCatalog()
 PASS   : SshAskpassTests::catalogParity()
 PASS   : SshAskpassTests::resourcesCoverSources()
 PASS   : SshAskpassTests::cleanupTestCase()
-Totals: 10 passed, 0 failed, 0 skipped, 0 blacklisted, 23ms
+Totals: 11 passed, 0 failed, 0 skipped, 0 blacklisted, 42ms
 ********* Finished testing of SshAskpassTests *********
 <end of output>
-Test time =   0.17 sec
+Test time =   0.15 sec
 ----------------------------------------------------------
 Test Passed.
-"ssh_askpass_tests" end time: Dec 06 17:25 CET
+"ssh_askpass_tests" end time: Dec 06 17:41 CET
 "ssh_askpass_tests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 06 17:25 CET
+End testing: Dec 06 17:41 CET

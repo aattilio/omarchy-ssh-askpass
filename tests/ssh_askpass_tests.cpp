@@ -78,6 +78,7 @@ private slots:
     void controllerAcceptWritesPassphrase();
     void controllerCancel();
     void themeReadsColorsToml();
+    void themeTextScaleFollowsShellToml();
     void translatorStatics();
     void translatorCatalog();
     void catalogParity();
@@ -124,6 +125,36 @@ void SshAskpassTests::themeReadsColorsToml() {
     Theme darkTheme(dark.path());
     QVERIFY(!darkTheme.light());
     QCOMPARE(darkTheme.accent(), QColor("#8AB4F8"));
+}
+
+void SshAskpassTests::themeTextScaleFollowsShellToml() {
+    // `omarchy display text size` writes [font] base-size in shell.toml,
+    // anchored at 12px = 1.0 and clamped to the layout range.
+    QTemporaryDir dir;
+    QVERIFY(dir.isValid());
+    QCOMPARE(Theme::shellTextScale(dir.filePath(QStringLiteral("missing.toml"))), 0.0);
+
+    const QString shell = writeFile(dir, QStringLiteral("shell.toml"),
+                                    "[font]\nbase-size = 18 # comment\n");
+    QVERIFY(!shell.isEmpty());
+    QCOMPARE(Theme::shellTextScale(shell), 1.5);
+
+    const QString clamped = writeFile(dir, QStringLiteral("big.toml"), "[font]\nbase-size = 99\n");
+    QCOMPARE(Theme::shellTextScale(clamped), 2.0);
+    const QString outside = writeFile(dir, QStringLiteral("other.toml"), "[other]\nbase-size = 18\n");
+    QCOMPARE(Theme::shellTextScale(outside), 0.0);
+
+    QCOMPARE(Theme::textScaleFor(11), 1.0);
+    QCOMPARE(Theme::textScaleFor(0), 1.0);
+
+    // A theme with a shell.toml next to it exposes the live scale.
+    QVERIFY(QDir().mkpath(dir.path() + QStringLiteral("/theme")));
+    writeFile(dir, QStringLiteral("theme/shell.toml"), "[font]\nbase-size = 24\n");
+    writeFile(dir, QStringLiteral("theme/colors.toml"), "accent = \"#FFD60A\"\n");
+    Theme theme(dir.path());
+    theme.followSystemFont();
+    QVERIFY(theme.textScale() >= 1.9); // 24px clamped toward 2.0
+    QVERIFY(!theme.fontFamily().isEmpty());
 }
 
 void SshAskpassTests::translatorStatics() {

@@ -1,2 +1,2 @@
-ssh_askpass_tests 1 0.173901
+ssh_askpass_tests 2 0.0740707
 ---

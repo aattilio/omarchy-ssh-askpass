@@ -122,6 +122,7 @@ ssh_askpass_tests: /usr/lib/libOpenGL.so
 ssh_askpass_tests: /usr/lib/libQt6Qml.so.6.12.1
 ssh_askpass_tests: /usr/lib/libQt6Network.so.6.12.1
 ssh_askpass_tests: /usr/lib/libsodium.so
+ssh_askpass_tests: /usr/lib/libfontconfig.so
 ssh_askpass_tests: /usr/lib/libQt6Core.so.6.12.1
 ssh_askpass_tests: CMakeFiles/ssh_askpass_tests.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/kairosci/prwork/sync/omarchy-ssh-askpass/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable ssh_askpass_tests"

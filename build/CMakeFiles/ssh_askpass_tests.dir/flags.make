@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGL_LIB -DQT_QMLINTEGRATION_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_TESTCASE_BUILDDIR=\"/home/kairosci/prwork/sync/omarchy-ssh-askpass/build\" -DQT_TESTCASE_SOURCEDIR=\"/home/kairosci/prwork/sync/omarchy-ssh-askpass\" -DQT_TESTLIB_LIB -DSSH_ASKPASS_SOURCE_DIR=\"/home/kairosci/prwork/sync/omarchy-ssh-askpass\"
 
-CXX_INCLUDES = -I/home/kairosci/prwork/sync/omarchy-ssh-askpass/build/ssh_askpass_tests_autogen/include -I/home/kairosci/prwork/sync/omarchy-ssh-askpass/src -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtQml -isystem /usr/include/qt6/QtQmlIntegration -isystem /usr/include/qt6/QtNetwork -isystem /usr/include/qt6/QtQuick -isystem /usr/include/qt6/QtOpenGL -isystem /usr/include/qt6/QtQuickControls2 -isystem /usr/include/qt6/QtTest
+CXX_INCLUDES = -I/home/kairosci/prwork/sync/omarchy-ssh-askpass/build/ssh_askpass_tests_autogen/include -I/home/kairosci/prwork/sync/omarchy-ssh-askpass/src -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtQml -isystem /usr/include/qt6/QtQmlIntegration -isystem /usr/include/qt6/QtNetwork -isystem /usr/include/qt6/QtQuick -isystem /usr/include/qt6/QtOpenGL -isystem /usr/include/qt6/QtQuickControls2 -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/qt6/QtTest
 
 CXX_FLAGS = -O3 -DNDEBUG -std=gnu++20 -Wall -Wextra -Wpedantic -Werror -mno-direct-extern-access
 

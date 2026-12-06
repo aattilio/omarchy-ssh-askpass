@@ -12,6 +12,7 @@ endif()
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Qml Quick QuickControls2 Test)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(SODIUM REQUIRED IMPORTED_TARGET libsodium)
+pkg_check_modules(FONTCONFIG REQUIRED IMPORTED_TARGET fontconfig)
 
 # Everything but main.cpp, shared by the app and the tests.
 add_library(ssh_askpass_core STATIC
@@ -24,7 +25,7 @@ add_library(ssh_askpass_core STATIC
 )
 target_include_directories(ssh_askpass_core PUBLIC src)
 target_link_libraries(ssh_askpass_core PUBLIC
-  Qt6::Core Qt6::Gui Qt6::Qml Qt6::Quick Qt6::QuickControls2 PkgConfig::SODIUM)
+  Qt6::Core Qt6::Gui Qt6::Qml Qt6::Quick Qt6::QuickControls2 PkgConfig::SODIUM PkgConfig::FONTCONFIG)
 target_compile_options(ssh_askpass_core PUBLIC -Wall -Wextra -Wpedantic -Werror)
 
 add_executable(omarchy-ssh-askpass src/main.cpp src/resources.qrc)
