@@ -1,0 +1,32 @@
+Start testing: Dec 06 17:25 CET
+----------------------------------------------------------
+1/1 Testing: ssh_askpass_tests
+1/1 Test: ssh_askpass_tests
+Command: "/home/kairosci/prwork/sync/omarchy-ssh-askpass/build/ssh_askpass_tests"
+Directory: /home/kairosci/prwork/sync/omarchy-ssh-askpass/build
+"ssh_askpass_tests" start time: Dec 06 17:25 CET
+Output:
+----------------------------------------------------------
+********* Start testing of SshAskpassTests *********
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20260810), omarchy 4.6.0.r8938.g8351a14
+PASS   : SshAskpassTests::initTestCase()
+PASS   : SshAskpassTests::controllerPrompt()
+PASS   : SshAskpassTests::controllerAcceptWritesPassphrase()
+PASS   : SshAskpassTests::controllerCancel()
+PASS   : SshAskpassTests::themeReadsColorsToml()
+PASS   : SshAskpassTests::translatorStatics()
+PASS   : SshAskpassTests::translatorCatalog()
+PASS   : SshAskpassTests::catalogParity()
+PASS   : SshAskpassTests::resourcesCoverSources()
+PASS   : SshAskpassTests::cleanupTestCase()
+Totals: 10 passed, 0 failed, 0 skipped, 0 blacklisted, 23ms
+********* Finished testing of SshAskpassTests *********
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"ssh_askpass_tests" end time: Dec 06 17:25 CET
+"ssh_askpass_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 06 17:25 CET

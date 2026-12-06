@@ -1,0 +1,2 @@
+# Empty dependencies file for ssh_askpass_core.
+# This may be replaced when dependencies are built.
