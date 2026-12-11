@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/kairosci/prwork/sync/omarchy-ssh-askpass/build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

@@ -1,7 +1,0 @@
-set(__QT_DEPLOY_TARGETS "ssh_askpass_core;omarchy-ssh-askpass;ssh_askpass_tests")
-set(__QT_DEPLOY_TARGET_ssh_askpass_core_FILE "/home/kairosci/prwork/sync/omarchy-ssh-askpass/build/libssh_askpass_core.a")
-set(__QT_DEPLOY_TARGET_ssh_askpass_core_TYPE STATIC_LIBRARY)
-set(__QT_DEPLOY_TARGET_omarchy-ssh-askpass_FILE "/home/kairosci/prwork/sync/omarchy-ssh-askpass/build/omarchy-ssh-askpass")
-set(__QT_DEPLOY_TARGET_omarchy-ssh-askpass_TYPE EXECUTABLE)
-set(__QT_DEPLOY_TARGET_ssh_askpass_tests_FILE "/home/kairosci/prwork/sync/omarchy-ssh-askpass/build/ssh_askpass_tests")
-set(__QT_DEPLOY_TARGET_ssh_askpass_tests_TYPE EXECUTABLE)
