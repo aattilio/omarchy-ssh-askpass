@@ -4,10 +4,10 @@ Documentation=man:ssh-agent(1)
 
 [Service]
 Type=simple
-RuntimeDirectory=omarchy
+RuntimeDirectory=omarchy-ssh-agent
 RuntimeDirectoryMode=0700
 UMask=0077
-ExecStart=/usr/bin/ssh-agent -D -a %t/omarchy/ssh-agent
+ExecStart=/usr/bin/ssh-agent -D -a %t/omarchy-ssh-agent/ssh-agent
 Restart=on-failure
 RestartSec=1
 
