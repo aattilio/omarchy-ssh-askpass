@@ -4,6 +4,8 @@
 
 The prompt follows Omarchy's current theme and language. The package also installs `omarchy-ssh-agent.service`, a per-user OpenSSH agent that listens on `$XDG_RUNTIME_DIR/omarchy/ssh-agent`. Omarchy configures `SSH_AUTH_SOCK` for applications and enables the service from its SSH-agent setup command. The service uses the user's runtime directory and does not run as root.
 
+The agent unit has no Linux capabilities, accepts local Unix-socket connections only, and runs with a read-only home and system filesystem. The passphrase prompt treats caller-provided prompt text as plain text and maps Hyprland's pixel radius to Qt's supported shape scale.
+
 Build it from the monorepo root:
 
 ```bash

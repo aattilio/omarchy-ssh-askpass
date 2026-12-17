@@ -23,6 +23,15 @@ ApplicationWindow {
     Material.background: theme.background
     Material.foreground: theme.foreground
 
+    readonly property int controlRoundedScale: {
+        if (theme.radius <= 0) return Material.NotRounded
+        if (theme.radius <= 4) return Material.ExtraSmallScale
+        if (theme.radius <= 8) return Material.SmallScale
+        if (theme.radius <= 12) return Material.MediumScale
+        if (theme.radius <= 20) return Material.LargeScale
+        return Material.ExtraLargeScale
+    }
+
     readonly property bool rightToLeft: Qt.application.layoutDirection === Qt.RightToLeft
     property bool completed: false
 
@@ -61,6 +70,7 @@ ApplicationWindow {
             Label {
                 Layout.fillWidth: true
                 text: askpass.prompt
+                textFormat: Text.PlainText
                 color: theme.foreground
                 wrapMode: Text.Wrap
                 maximumLineCount: 3
@@ -70,7 +80,7 @@ ApplicationWindow {
             TextField {
                 id: passphraseField
                 Layout.fillWidth: true
-                Material.roundedScale: theme.radius
+                Material.roundedScale: window.controlRoundedScale
                 placeholderText: qsTr("Passphrase")
                 echoMode: TextInput.Password
                 selectByMouse: true
@@ -83,14 +93,14 @@ ApplicationWindow {
                 Item { Layout.fillWidth: true }
                 Button {
                     text: qsTr("Cancel")
-                    Material.roundedScale: theme.radius
+                    Material.roundedScale: window.controlRoundedScale
                     onClicked: window.reject()
                 }
                 Button {
                     id: acceptButton
                     text: qsTr("Unlock")
                     highlighted: true
-                    Material.roundedScale: theme.radius
+                    Material.roundedScale: window.controlRoundedScale
                     onClicked: window.submit()
                     contentItem: Label {
                         text: acceptButton.text
