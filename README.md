@@ -6,9 +6,10 @@ The prompt follows Omarchy's current theme and language. The package also instal
 
 The agent unit has no Linux capabilities, accepts local Unix-socket connections only, and runs with a read-only home and system filesystem. The passphrase prompt treats caller-provided prompt text as plain text and maps Hyprland's pixel radius to Qt's supported shape scale.
 
-Build it from the monorepo root:
+Build and test from this repository's root:
 
 ```bash
-cmake -S . -B build/ssh-askpass -DOMARCHY_APP=ssh-askpass
-cmake --build build/ssh-askpass
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --parallel 2
+ctest --test-dir build --output-on-failure
 ```
